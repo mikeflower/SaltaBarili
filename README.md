@@ -20,7 +20,7 @@ Si può anche scaricare `index.html` e aprirlo con un doppio clic: tutto il gioc
 | P | pausa |
 | M | suono sì/no |
 
-Su telefono e tablet ci sono i pulsanti sotto il gioco.
+Su telefono e tablet c'è un joystick sotto il gioco: trascina il pomello di lato per muoverti, in su per saltare (riportalo al centro e spingilo di nuovo in su per il doppio salto), in giù per abbassarti.
 
 ## Cosa c'è nel gioco
 
